@@ -1,0 +1,16 @@
+{
+  "name": "test-agent-2",
+  "description": "test-description",
+  "prompt": "file://test-agent-2-resources/test-prompt.md",
+  "mcpServers": {},
+  "tools": [
+    "*"
+  ],
+  "allowedTools": [],
+  "resources": [
+    "file://test-agent-2-resources/test-resource.md"
+  ],
+  "hooks": {},
+  "keyboardShortcut": null,
+  "welcomeMessage": "test-welcome"
+}

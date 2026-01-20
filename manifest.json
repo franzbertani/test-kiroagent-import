@@ -1,0 +1,14 @@
+{
+  "version": "2.0",
+  "exportDate": "2026-01-20T22:26:13.540Z",
+  "agents": [
+    {
+      "name": "test-agent-2",
+      "path": "agents/test-agent-2"
+    },
+    {
+      "name": "test-agent-1",
+      "path": "agents/test-agent-1"
+    }
+  ]
+}

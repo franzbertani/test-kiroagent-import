@@ -1,0 +1,44 @@
+{
+  "name": "test-agent-1",
+  "description": "test-desc",
+  "prompt": "file://test-agent-1-resources/test-prompt.md",
+  "mcpServers": {
+    "awslabs.aws-documentation-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "awslabs.aws-documentation-mcp-server@latest"
+      ],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR",
+        "AWS_DOCUMENTATION_PARTITION": "aws",
+        "MCP_USER_AGENT": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    }
+  },
+  "tools": [
+    "*"
+  ],
+  "allowedTools": [
+    "read",
+    "glob",
+    "grep",
+    "write",
+    "shell",
+    "aws",
+    "web_search",
+    "web_fetch",
+    "introspect",
+    "report",
+    "knowledge",
+    "thinking",
+    "todo",
+    "use_subagent"
+  ],
+  "resources": [
+    "file://test-agent-1-resources/test-resource.md",
+    "skill://test-agent-1-resources/test-skill.md"
+  ],
+  "hooks": {},
+  "keyboardShortcut": null,
+  "welcomeMessage": "test-welcome"
+}
